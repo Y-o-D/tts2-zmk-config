@@ -14,8 +14,7 @@
             , <&key_physical_attrs 100 100  300   60       0     0     0>
             , <&key_physical_attrs 100 100  400  280       0     0     0>
             , <&key_physical_attrs 100 100  500  280       0     0     0>
-            , <&key_physical_attrs 100 100  700  280       0     0     0>
-            , <&key_physical_attrs 100 100  800  280       0     0     0>
+            , <&key_physical_attrs 100 100  800  380       0     0     0>
             , <&key_physical_attrs 100 100  900   60       0     0     0>
             , <&key_physical_attrs 100 100 1000    0       0     0     0>
             , <&key_physical_attrs 100 100 1100   40       0     0     0>
@@ -26,7 +25,6 @@
             , <&key_physical_attrs 100 100  400  380       0     0     0>
             , <&key_physical_attrs 100 100  500  380       0     0     0>
             , <&key_physical_attrs 100 100  700  380       0     0     0>
-            , <&key_physical_attrs 100 100  800  380       0     0     0>
             , <&key_physical_attrs 100 100  900  160       0     0     0>
             , <&key_physical_attrs 100 100 1000  100       0     0     0>
             , <&key_physical_attrs 100 100 1100  140       0     0     0>
@@ -37,10 +35,13 @@
             , <&key_physical_attrs 100 100  400  480       0     0     0>
             , <&key_physical_attrs 100 100  500  480       0     0     0>
             , <&key_physical_attrs 100 100  700  480       0     0     0>
-            , <&key_physical_attrs 100 100  800  480       0     0     0>
             , <&key_physical_attrs 100 100  900  260       0     0     0>
             , <&key_physical_attrs 100 100 1000  200       0     0     0>
             , <&key_physical_attrs 100 100 1100  240       0     0     0>
-            ;
+            , <&key_physical_attrs 100 100  800  480       0     0     0>
+            , <&key_physical_attrs 100 100  900  360       0     0     0>
+            , <&key_physical_attrs 100 100 1000  300       0     0     0>
+            , <&key_physical_attrs 100 100 1100  340       0     0     0>
+            ;     
     };
 };
