@@ -1,0 +1,7 @@
+name: zmk-input-processor-drop-xy
+
+build:
+  cmake: .
+  settings:
+    dts_root: .
+     

@@ -1,0 +1,14 @@
+description: Drop relative X and Y mouse movement events
+compatible: "zmk,input-processor-drop-xy"
+
+include: base.yaml
+
+properties:
+  "#input-processor-cells":
+    type: int
+    const: 0
+
+  track-remainders:
+    type: boolean
+    description: Track fractional movement remainders
+    

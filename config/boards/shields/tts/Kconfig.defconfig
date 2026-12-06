@@ -1,0 +1,23 @@
+if SHIELD_TTS_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "tts"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_TTS_RIGHT || SHIELD_TTS_LEFT
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_BLE
+    default y
+
+config ZMK_SPLIT_BLE
+    default y
+    
+endif
+

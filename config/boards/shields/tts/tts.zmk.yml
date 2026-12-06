@@ -1,0 +1,15 @@
+file_format: "1"
+id: tts
+name: tts
+type: shield
+url: https://github.com/Y-o-D/tts-zmk-config
+requires: [ "xiao", "pro_micro" ]
+exposes: []
+features:
+  - keys
+  - pointer
+  - encoder
+siblings:
+  - tts_left
+  - tts_right
+  
