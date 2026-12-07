@@ -24,7 +24,7 @@
         compatible = "zmk,keymap-sensors";
         status = "okay";
         sensors = <&s_encoder_left &s_encoder_right>;
-        triggers-per-rotation = <12>;
+        triggers-per-rotation = <24>;
     };
 
     chosen {
