@@ -11,7 +11,7 @@
     s_encoder_left: s_encoder_left {
         compatible = "alps,ec11";
         status = "disabled";
-        steps = <60>;
+        steps = <96>;
     };
 
     s_encoder_right: s_encoder_right {
@@ -24,7 +24,7 @@
         compatible = "zmk,keymap-sensors";
         status = "okay";
         sensors = <&s_encoder_left &s_encoder_right>;
-        triggers-per-rotation = <24>;
+        triggers-per-rotation = <12>;
     };
 
     chosen {
