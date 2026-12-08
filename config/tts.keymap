@@ -433,16 +433,6 @@
     combos {
         compatible = "zmk,combos";
 
-        Minus {
-            bindings = <&kp MINUS>;
-            key-positions = <19 20 21>;
-        };
-
-        Underscore {
-            bindings = <&kp UNDERSCORE>;
-            key-positions = <30 31 32>;
-        };
-
         LPARenth {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <8 19>;
@@ -478,24 +468,9 @@
             key-positions = <21 32>;
         };
 
-        Backslash {
-            bindings = <&kp BACKSLASH>;
-            key-positions = <8 20>;
-        };
-
         Slash {
             bindings = <&kp SLASH>;
             key-positions = <20 10>;
-        };
-
-        Question {
-            bindings = <&m_question>;
-            key-positions = <8 19 30>;
-        };
-
-        Exclamation {
-            bindings = <&kp EXCLAMATION>;
-            key-positions = <9 20 31>;
         };
 
         Pipe {
@@ -667,6 +642,31 @@
             bindings = <&m_tilde>;
             key-positions = <8 9 7>;
         };
+
+        Minus_ {
+            bindings = <&kp MINUS>;
+            key-positions = <19 17 18>;
+        };
+
+        Underscore_ {
+            bindings = <&kp UNDERSCORE>;
+            key-positions = <31 32 33>;
+        };
+
+        Question_ {
+            bindings = <&m_question>;
+            key-positions = <7 17 27>;
+        };
+
+        Backslash_ {
+            bindings = <&kp BACKSLASH>;
+            key-positions = <18 7>;
+        };
+
+        Exclamation_ {
+            bindings = <&kp EXCLAMATION>;
+            key-positions = <28 18 8>;
+        };
     };
 
     keymap {
@@ -674,10 +674,10 @@
 
         default_layer {
             bindings = <
-  &HM_mo 1 Q            &kp W  &kp E  &kp R  &HM_to LEFT_WIN 0      &kp T  &HM_mo 1 SPACE   &kp P               &kp I  &kp O
-  &HM_mo 2 A            &kp S  &kp D  &kp F  &HM_to LEFT_CONTROL 1  &kp G  &HM_mo 2 PERIOD  &HM_mo 2 SEMICOLON  &kp K  &kp L
-  &HM_kp RIGHT_SHIFT Z  &kp X  &kp C  &kp V  &HM_to LEFT_ALT 2      &kp B  &kp N            &kp SPACE           &kp M  &kp COMMA
-  &kp N                 &kp F  &kp M  &kp C
+  &HM_mo 1 Q            &kp W  &kp E    &kp R      &HM_to LEFT_WIN 0      &kp T  &HM_mo 2 SPACE   &kp U  &kp I      &kp O
+  &HM_mo 2 A            &kp S  &kp D    &kp F      &HM_to LEFT_CONTROL 1  &kp G  &kp RIGHT_SHIFT  &kp J  &kp K      &kp L
+  &HM_kp RIGHT_SHIFT Z  &kp X  &kp C    &kp V      &HM_to LEFT_ALT 2      &kp B  &kp RCTRL        &kp M  &kp COMMA  &kp PERIOD
+  &kp RIGHT_ALT         &ZPT   &TOCHKA  &kp SPACE
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
@@ -685,10 +685,10 @@
 
         layer_1 {
             bindings = <
-  &kp N0                        &kp N7        &kp N8        &kp N9        &HM_to LEFT_WIN 0      &trans  &mkp MB1  &mkp MB1        &kp UP_ARROW    &mkp MB2
-  &mo 1                         &kp NUMBER_4  &kp N5        &kp NUMBER_6  &HM_to LEFT_CONTROL 1  &trans  &mkp MB2  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
-  &HM_kp LEFT_SHIFT LEFT_SHIFT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &HM_to LEFT_ALT 2      &trans  &mkp MB3  &kp LC(Z)       &mkp MB3        &kp LC(S)
-  &trans                        &kp LC(X)     &kp LC(C)     &kp LC(V)
+  &HM_mo 1 N0                   &kp N7        &kp N8        &kp N9         &HM_to LEFT_WIN 0      &trans  &mo 2            &mkp MB1        &kp UP_ARROW    &mkp MB2
+  &mo 2                         &kp NUMBER_4  &kp N5        &kp NUMBER_6   &HM_to LEFT_CONTROL 1  &trans  &kp RIGHT_SHIFT  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+  &HM_kp LEFT_SHIFT LEFT_SHIFT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3   &HM_to LEFT_ALT 2      &trans  &kp RCTRL        &kp LC(Z)       &mkp MB3        &kp LC(S)
+  &kp RIGHT_ALT                 &ZPT          &TOCHKA       &kp LC(SPACE)
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
@@ -696,10 +696,10 @@
 
         layer_2 {
             bindings = <
-  &kp F1                    &kp F2           &kp F3           &kp F4           &HM_to LEFT_WIN 0      &trans  &trans                         &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9
-  &HM_mo 1 F5               &kp F6           &kp F7           &kp F8           &HM_to LEFT_CONTROL 1  &trans  &Hold_MacTCHK RIGHT_CONTROL 0  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6
-  &HM_kp LEFT_SHIFT F9      &kp F10          &kp F11          &kp F12          &HM_to LEFT_ALT 2      &trans  &Hold_MacZPT RIGHT_ALT 0       &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
-  &Hold_MacZPT RIGHT_ALT 0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
+  &HM_mo 1 F1           &kp F2   &kp F3   &kp F4     &HM_to LEFT_WIN 0      &trans  &trans           &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9
+  &HM_mo 2 F5           &kp F6   &kp F7   &kp F8     &HM_to LEFT_CONTROL 1  &trans  &kp RIGHT_SHIFT  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6
+  &HM_kp LEFT_SHIFT F9  &kp F10  &kp F11  &kp F12    &HM_to LEFT_ALT 2      &trans  &kp RCTRL        &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
+  &kp RIGHT_ALT         &ZPT     &TOCHKA  &kp SPACE
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
