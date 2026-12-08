@@ -433,164 +433,19 @@
     combos {
         compatible = "zmk,combos";
 
-        LPARenth {
-            bindings = <&kp LEFT_PARENTHESIS>;
-            key-positions = <8 19>;
-        };
-
-        RPARenth {
-            bindings = <&kp RIGHT_PARENTHESIS>;
-            key-positions = <7 8 19>;
-        };
-
-        Left_Bracket {
-            bindings = <&kp LEFT_BRACKET>;
-            key-positions = <9 20>;
-        };
-
-        Right_Bracket {
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <10 21>;
-        };
-
-        Grave {
-            bindings = <&kp GRAVE>;
-            key-positions = <19 30>;
-        };
-
-        Double_Quotes {
-            bindings = <&m_quote>;
-            key-positions = <20 31>;
-        };
-
-        Apostrophe {
-            bindings = <&kp SQT>;
-            key-positions = <21 32>;
-        };
-
-        Semicolon {
-            bindings = <&m_semi>;
-            key-positions = <7 8>;
-        };
-
-        Colon {
-            bindings = <&m_colon>;
-            key-positions = <7 9>;
-        };
-
-        Equal {
-            bindings = <&kp EQUAL>;
-            key-positions = <7 10>;
-        };
-
-        Plus {
-            bindings = <&kp PLUS>;
-            key-positions = <8 10>;
-        };
-
-        Asterisk {
-            bindings = <&kp ASTERISK>;
-            key-positions = <30 32>;
-        };
-
-        R_Escape {
-            bindings = <&kp ESCAPE>;
-            key-positions = <8 9>;
-        };
-
-        L_Escape {
+        L_Escape_ {
             bindings = <&kp ESCAPE>;
             key-positions = <0 1>;
         };
 
-        L_Tab {
-            bindings = <&kp TAB>;
-            key-positions = <11 12>;
-        };
-
-        Zero {
-            bindings = <&kp KP_NUMBER_0>;
-            key-positions = <30 31>;
-        };
-
-        L_Enter {
-            bindings = <&kp ENTER>;
-            key-positions = <31 32>;
-        };
-
-        At_Sign {
-            bindings = <&m_at>;
-            key-positions = <19 20 30 31>;
-        };
-
-        Hash {
-            bindings = <&m_hash>;
-            key-positions = <7 8 10>;
-        };
-
-        Persent {
-            bindings = <&kp PERCENT>;
-            key-positions = <30 20 10>;
-        };
-
-        Ampersand {
-            bindings = <&m_amps>;
-            key-positions = <9 10 20 21>;
-        };
-
-        Dollar {
-            bindings = <&m_dollar>;
-            key-positions = <20 31 21 32>;
-        };
-
-        Caret {
-            bindings = <&m_caret>;
-            key-positions = <19 9 21>;
-        };
-
-        CapsLock {
-            bindings = <&kp CAPSLOCK>;
-            key-positions = <22 23>;
-        };
-
-        Degree {
-            bindings = <&Degree>;
-            key-positions = <8 9 19 20>;
-        };
-
-        Diameter {
-            bindings = <&Diameter>;
-            key-positions = <30 20>;
-        };
-
-        To_layer_0 {
-            bindings = <&to 0>;
-            key-positions = <6 17>;
-        };
-
-        To_layer_1 {
-            bindings = <&to 1>;
-            key-positions = <17 28>;
-        };
-
-        L_Delete {
+        L_Delete_ {
             bindings = <&kp DELETE>;
             key-positions = <2 3>;
         };
 
-        L_Backspace {
-            bindings = <&kp BACKSPACE>;
-            key-positions = <13 14>;
-        };
-
-        L_space {
+        L_space_ {
             bindings = <&kp SPACE>;
             key-positions = <1 2>;
-        };
-
-        Delete {
-            bindings = <&kp DELETE>;
-            key-positions = <9 10>;
         };
 
         Tilde_ {
@@ -601,11 +456,6 @@
         Minus_ {
             bindings = <&kp MINUS>;
             key-positions = <19 17 18>;
-        };
-
-        Underscore____ {
-            bindings = <&kp UNDERSCORE>;
-            key-positions = <31 32 33>;
         };
 
         Question_ {
@@ -686,6 +536,181 @@
         Language_Swich_ {
             bindings = <&kp LA(LEFT_SHIFT)>;
             key-positions = <19 17>;
+        };
+
+        L_Backspace_ {
+            bindings = <&kp BACKSPACE>;
+            key-positions = <13 12>;
+        };
+
+        R_Delete_ {
+            bindings = <&kp DELETE>;
+            key-positions = <9 8>;
+        };
+
+        CapsLock_ {
+            bindings = <&kp CAPSLOCK>;
+            key-positions = <20 21>;
+        };
+
+        L_Enter_ {
+            bindings = <&kp ENTER>;
+            key-positions = <22 23>;
+        };
+
+        L_Tab_ {
+            bindings = <&kp TAB>;
+            key-positions = <11 10>;
+        };
+
+        Plus_ {
+            bindings = <&kp PLUS>;
+            key-positions = <7 9>;
+        };
+
+        Asterisk_ {
+            bindings = <&kp ASTERISK>;
+            key-positions = <27 29>;
+        };
+
+        Equal_ {
+            bindings = <&kp EQUAL>;
+            key-positions = <31 33>;
+        };
+
+        Degree_ {
+            bindings = <&Degree>;
+            key-positions = <8 9 19 18>;
+        };
+
+        Persent_ {
+            bindings = <&kp PERCENT>;
+            key-positions = <9 18 27>;
+        };
+
+        Diameter_ {
+            bindings = <&Diameter>;
+            key-positions = <27 18>;
+        };
+
+        Apostrophe_ {
+            bindings = <&kp SQT>;
+            key-positions = <6 7>;
+        };
+
+        Grave_ {
+            bindings = <&kp GRAVE>;
+            key-positions = <6 8>;
+        };
+
+        Semicolon_ {
+            bindings = <&m_semi>;
+            key-positions = <31 6>;
+        };
+
+        Double_Quotes_ {
+            bindings = <&m_quote>;
+            key-positions = <6 9>;
+        };
+
+        LPARenth_ {
+            bindings = <&kp LEFT_PARENTHESIS>;
+            key-positions = <6 18>;
+        };
+
+        RPARenth_ {
+            bindings = <&kp RIGHT_PARENTHESIS>;
+            key-positions = <19 6>;
+        };
+
+        Colon_ {
+            bindings = <&m_colon>;
+            key-positions = <32 6>;
+        };
+
+        Left_Bracket_ {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <6 28>;
+        };
+
+        Right_Bracket_ {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <6 29>;
+        };
+
+        To_layer_0_ {
+            bindings = <&to 0>;
+            key-positions = <16 6>;
+        };
+
+        To_layer_1_ {
+            bindings = <&to 1>;
+            key-positions = <6 30>;
+        };
+
+        Caret_ {
+            bindings = <&m_caret>;
+            key-positions = <19 17 8>;
+        };
+
+        At_Sign_ {
+            bindings = <&m_at>;
+            key-positions = <6 17>;
+        };
+
+        Ampersand_ {
+            bindings = <&m_amps>;
+            key-positions = <6 27>;
+        };
+
+        Dollar_ {
+            bindings = <&m_dollar>;
+            key-positions = <33 6>;
+        };
+
+        Hash_ {
+            bindings = <&m_hash>;
+            key-positions = <31 32 33>;
+        };
+
+        Y_ {
+            bindings = <&kp Y>;
+            key-positions = <7 8>;
+        };
+
+        H_ {
+            bindings = <&kp H>;
+            key-positions = <17 18>;
+        };
+
+        N_ {
+            bindings = <&kp N>;
+            key-positions = <27 28>;
+        };
+
+        P_ {
+            bindings = <&kp P>;
+            key-positions = <7 17>;
+        };
+
+        X_xa {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <8 18>;
+        };
+
+        Tv_Znak {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <9 19>;
+        };
+
+        Jee_ {
+            bindings = <&kp SEMICOLON>;
+            key-positions = <18 28>;
+        };
+
+        Ee_ {
+            bindings = <&kp SQT>;
+            key-positions = <19 29>;
         };
     };
 
