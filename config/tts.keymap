@@ -63,7 +63,7 @@
         ec_s: mouse_scroll {
             compatible = "zmk,behavior-input-two-axis";
             #binding-cells = <1>;
-            trigger-period-ms = <12>; 
+            trigger-period-ms = <12>;
             x-input-code = <INPUT_REL_HWHEEL>;
             y-input-code = <INPUT_REL_WHEEL>;
             time-to-max-speed-ms = <177>;
@@ -74,6 +74,7 @@
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&ec_s MOVE_Y(-37)>, <&ec_s MOVE_Y(37)>;
+
             tap-ms = <65>;
         };
 
@@ -86,6 +87,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HM_TO";
             bindings = <&kp>, <&to>;
+
             #binding-cells = <2>;
             tapping-term-ms = <200>;
             quick-tap-ms = <150>;
@@ -96,6 +98,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HM_MO";
             bindings = <&mo>, <&kp>;
+
             #binding-cells = <2>;
             tapping-term-ms = <200>;
             quick-tap-ms = <150>;
@@ -106,17 +109,19 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HM_KP";
             bindings = <&kp>, <&kp>;
+
             #binding-cells = <2>;
             tapping-term-ms = <175>;
             quick-tap-ms = <150>;
             require-prior-idle-ms = <125>;
-            flavor = "balanced"; 
+            flavor = "balanced";
         };
 
         Hold_MacTCHK: Hold_MacTCHK {
             compatible = "zmk,behavior-hold-tap";
             label = "HOLD_MACTCHK";
             bindings = <&kp>, <&TOCHKA>;
+
             #binding-cells = <2>;
             tapping-term-ms = <175>;
             quick-tap-ms = <150>;
@@ -127,6 +132,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HOLD_MACZPT";
             bindings = <&kp>, <&ZPT>;
+
             #binding-cells = <2>;
             tapping-term-ms = <175>;
             quick-tap-ms = <150>;
@@ -136,247 +142,296 @@
 
     macros {
         // ` (Alt + 0096)
+
         m_grave: m_grave {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N9 &kp KP_N6>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N9 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // ~ (Alt + 0126)
+
         m_tilde: m_tilde {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N2 &kp KP_N6>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N1 &kp KP_N2 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // < (Alt + 0060)
+
         m_lt: m_lt {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N0>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N0>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // > (Alt + 0062)
+
         m_gt: m_gt {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N2>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N2>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // " (Alt + 0034)
+
         m_quote: m_quote {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N4>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N4>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // № (Alt + 0185)
+
         m_numsign: m_numsign {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N8 &kp KP_N5>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N1 &kp KP_N8 &kp KP_N5>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // ; (Alt + 0059)
+
         m_semi: m_semi {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N5 &kp KP_N9>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N5 &kp KP_N9>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // : (Alt + 0058)
+
         m_colon: m_colon {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N5 &kp KP_N8>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N5 &kp KP_N8>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // ? (Alt + 0063)
+
         m_question: m_question {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N3>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N3>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // @ (Alt + 0064)
+
         m_at: m_at {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N4>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N6 &kp KP_N4>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // # (Alt + 0035)
+
         m_hash: m_hash {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N5>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N5>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // $ (Alt + 0036)
+
         m_dollar: m_dollar {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N6>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // ^ (Alt + 0094)
+
         m_caret: m_caret {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N9 &kp KP_N4>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N9 &kp KP_N4>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // & (Alt + 0038)
+
         m_amps: m_amps {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N8>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N0 &kp KP_N3 &kp KP_N8>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // . (Alt + 46)
+
         TOCHKA: TOCHKA {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N4 &kp KP_N6>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N4 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // , (Alt + 44)
+
         ZPT: ZPT {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N4 &kp KP_N4>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N4 &kp KP_N4>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // ° (Alt + 0176)
+
         Degree: Degree {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N7 &kp KP_N6>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N1 &kp KP_N7 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LALT>;
         };
 
         // Ø (Alt + 0216)
+
         Diameter: Diameter {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <5>;
             tap-ms = <5>;
-            bindings
-                = <&macro_press &kp LALT>
-                , <&macro_tap &kp KP_N0 &kp KP_N2 &kp KP_N1 &kp KP_N6>
-                , <&macro_release &kp LALT>
-                ;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0 &kp KP_N2 &kp KP_N1 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LALT>;
         };
     };
 
     combos {
         compatible = "zmk,combos";
-
-        Tilde {
-            bindings = <&kp TILDE>;
-            key-positions = <8 9 10>;
-        };
 
         Minus {
             bindings = <&kp MINUS>;
@@ -607,6 +662,11 @@
             bindings = <&m_numsign>;
             key-positions = <19 9 10>;
         };
+
+        Tilde_ {
+            bindings = <&m_tilde>;
+            key-positions = <8 9 7>;
+        };
     };
 
     keymap {
@@ -614,10 +674,10 @@
 
         default_layer {
             bindings = <
-  &HM_mo 1 Q            &kp W  &kp E  &kp R  &HM_to LEFT_WIN 0      &kp T  &kp Y  &kp P               &kp U  &kp I
-  &HM_mo 2 A            &kp S  &kp D  &kp F  &HM_to LEFT_CONTROL 1  &kp G  &kp H  &HM_mo 2 SEMICOLON  &kp J  &kp K                 
-  &HM_kp RIGHT_SHIFT Z  &kp X  &kp C  &kp V  &HM_to LEFT_ALT 2      &kp B  &kp N  &kp SPACE           &kp M  &kp C
-                                                                           &kp N  &kp F               &kp M  &kp C
+  &HM_mo 1 Q            &kp W  &kp E  &kp R  &HM_to LEFT_WIN 0      &kp T  &HM_mo 1 SPACE   &kp P               &kp I  &kp O
+  &HM_mo 2 A            &kp S  &kp D  &kp F  &HM_to LEFT_CONTROL 1  &kp G  &HM_mo 2 PERIOD  &HM_mo 2 SEMICOLON  &kp K  &kp L
+  &HM_kp RIGHT_SHIFT Z  &kp X  &kp C  &kp V  &HM_to LEFT_ALT 2      &kp B  &kp N            &kp SPACE           &kp M  &kp COMMA
+  &kp N                 &kp F  &kp M  &kp C
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
@@ -625,10 +685,10 @@
 
         layer_1 {
             bindings = <
-  &kp N0                        &kp N7        &kp N8        &kp N9        &HM_to LEFT_WIN 0      &trans  &mkp MB1  &kp LC(Z)       &kp UP_ARROW    &kp LC(S)
+  &kp N0                        &kp N7        &kp N8        &kp N9        &HM_to LEFT_WIN 0      &trans  &mkp MB1  &mkp MB1        &kp UP_ARROW    &mkp MB2
   &mo 1                         &kp NUMBER_4  &kp N5        &kp NUMBER_6  &HM_to LEFT_CONTROL 1  &trans  &mkp MB2  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
-  &HM_kp LEFT_SHIFT LEFT_SHIFT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &HM_to LEFT_ALT 2      &trans  &mkp MB3  &kp LC(X)       &kp LC(C)       &kp LC(V)
-                                                                                                         &trans    &trans          &trans          &trans
+  &HM_kp LEFT_SHIFT LEFT_SHIFT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &HM_to LEFT_ALT 2      &trans  &mkp MB3  &kp LC(Z)       &mkp MB3        &kp LC(S)
+  &trans                        &kp LC(X)     &kp LC(C)     &kp LC(V)
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
@@ -636,10 +696,10 @@
 
         layer_2 {
             bindings = <
-  &kp F1                &kp F2   &kp F3   &kp F4   &HM_to LEFT_WIN 0      &trans  &trans                         &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9
-  &HM_mo 1 F5           &kp F6   &kp F7   &kp F8   &HM_to LEFT_CONTROL 1  &trans  &Hold_MacTCHK RIGHT_CONTROL 0  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6
-  &HM_kp LEFT_SHIFT F9  &kp F10  &kp F11  &kp F12  &HM_to LEFT_ALT 2      &trans  &Hold_MacZPT RIGHT_ALT 0       &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
-                                                                                  &Hold_MacZPT RIGHT_ALT 0       &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
+  &kp F1                    &kp F2           &kp F3           &kp F4           &HM_to LEFT_WIN 0      &trans  &trans                         &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9
+  &HM_mo 1 F5               &kp F6           &kp F7           &kp F8           &HM_to LEFT_CONTROL 1  &trans  &Hold_MacTCHK RIGHT_CONTROL 0  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6
+  &HM_kp LEFT_SHIFT F9      &kp F10          &kp F11          &kp F12          &HM_to LEFT_ALT 2      &trans  &Hold_MacZPT RIGHT_ALT 0       &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
+  &Hold_MacZPT RIGHT_ALT 0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
@@ -650,7 +710,7 @@
   &kp PAGE_UP     &kp HOME      &kp SCROLLLOCK  &kp PRINTSCREEN  &HM_to LEFT_WIN 0      &trans  &trans  &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2
   &kp PAGE_DOWN   &kp END       &kp C_PAUSE     &kp INSERT       &HM_to LEFT_CONTROL 1  &trans  &trans  &bt BT_SEL 3    &bt BT_SEL 4  &bt BT_CLR
   &studio_unlock  &aim AIM_TOG  &trans          &kp K_MENU       &HM_to LEFT_ALT 2      &trans  &trans  &bt BT_CLR_ALL  &bt BT_PRV    &bt BT_NXT
-                                                                                                &trans  &trans          &trans        &trans                             
+  &trans          &trans        &trans          &trans
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
