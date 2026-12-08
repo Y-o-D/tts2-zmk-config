@@ -468,16 +468,6 @@
             key-positions = <21 32>;
         };
 
-        Slash {
-            bindings = <&kp SLASH>;
-            key-positions = <20 10>;
-        };
-
-        Pipe {
-            bindings = <&kp PIPE>;
-            key-positions = <10 21 32>;
-        };
-
         Semicolon {
             bindings = <&m_semi>;
             key-positions = <7 8>;
@@ -503,11 +493,6 @@
             key-positions = <30 32>;
         };
 
-        Language_Swich {
-            bindings = <&kp LA(LEFT_SHIFT)>;
-            key-positions = <19 21>;
-        };
-
         R_Escape {
             bindings = <&kp ESCAPE>;
             key-positions = <8 9>;
@@ -516,11 +501,6 @@
         L_Escape {
             bindings = <&kp ESCAPE>;
             key-positions = <0 1>;
-        };
-
-        R_Tab {
-            bindings = <&kp TAB>;
-            key-positions = <19 20>;
         };
 
         L_Tab {
@@ -533,14 +513,9 @@
             key-positions = <30 31>;
         };
 
-        Enter {
+        L_Enter {
             bindings = <&kp ENTER>;
             key-positions = <31 32>;
-        };
-
-        R_Enter {
-            bindings = <&kp ENTER>;
-            key-positions = <24 25>;
         };
 
         At_Sign {
@@ -598,11 +573,6 @@
             key-positions = <17 28>;
         };
 
-        R_Backspace {
-            bindings = <&kp BACKSPACE>;
-            key-positions = <20 21>;
-        };
-
         L_Delete {
             bindings = <&kp DELETE>;
             key-positions = <2 3>;
@@ -623,21 +593,6 @@
             key-positions = <9 10>;
         };
 
-        Tochka {
-            bindings = <&TOCHKA>;
-            key-positions = <17 18>;
-        };
-
-        ZPT {
-            bindings = <&ZPT>;
-            key-positions = <28 29>;
-        };
-
-        NumSign {
-            bindings = <&m_numsign>;
-            key-positions = <19 9 10>;
-        };
-
         Tilde_ {
             bindings = <&m_tilde>;
             key-positions = <8 9 7>;
@@ -648,7 +603,7 @@
             key-positions = <19 17 18>;
         };
 
-        Underscore_ {
+        Underscore____ {
             bindings = <&kp UNDERSCORE>;
             key-positions = <31 32 33>;
         };
@@ -666,6 +621,71 @@
         Exclamation_ {
             bindings = <&kp EXCLAMATION>;
             key-positions = <28 18 8>;
+        };
+
+        Ctrl+x {
+            bindings = <&kp LC(X)>;
+            key-positions = <27 31>;
+        };
+
+        Ctrl+c {
+            bindings = <&kp LC(C)>;
+            key-positions = <28 32>;
+        };
+
+        Ctrl+v {
+            bindings = <&kp LC(V)>;
+            key-positions = <29 33>;
+        };
+
+        Esc {
+            bindings = <&kp ESCAPE>;
+            key-positions = <31 32>;
+        };
+
+        Enter {
+            bindings = <&kp ENTER>;
+            key-positions = <32 33>;
+        };
+
+        Slash_ {
+            bindings = <&kp KP_SLASH>;
+            key-positions = <18 9>;
+        };
+
+        Pipe_ {
+            bindings = <&kp PIPE>;
+            key-positions = <9 19 29>;
+        };
+
+        Underscore_ {
+            bindings = <&kp UNDERSCORE>;
+            key-positions = <27 29 28>;
+        };
+
+        NumSign_ {
+            bindings = <&m_numsign>;
+            key-positions = <9 17 8>;
+        };
+
+        R_Backspace_ {
+            bindings = <&kp BACKSPACE>;
+            key-positions = <18 19>;
+        };
+
+        Zero_ {
+            bindings = <&kp KP_NUMBER_0>;
+            key-positions = <17 27>;
+        };
+
+        R_Tab_ {
+            bindings = <&kp TAB>;
+            key-positions = <29 28>;
+        };
+
+        Language_Swich_ {
+            bindings = <&kp LA(LEFT_SHIFT)>;
+            key-positions = <19 17>;
         };
     };
 
