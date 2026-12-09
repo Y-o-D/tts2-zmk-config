@@ -428,6 +428,62 @@
                 <&macro_release>,
                 <&kp LALT>;
         };
+
+        m_grave: m_grave {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_tap>,
+                <&kp KP_N9 &kp KP_N6>,
+                <&macro_release>,
+                <&kp LEFT_ALT>;
+
+            label = "M_GRAVE";
+        };
+
+        m_apostrophe: m_apostrophe {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_tap>,
+                <&kp KP_N3 &kp KP_N9>,
+                <&macro_release>,
+                <&kp LEFT_ALT>;
+
+            label = "M_APOSTROPHE";
+        };
+
+        m_kv_sk_l: m_kv_sk_l {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_tap>,
+                <&kp KP_N9 &kp KP_N1>,
+                <&macro_release>,
+                <&kp LEFT_ALT>;
+
+            label = "M_KV_SK_L";
+        };
+
+        m_kv_sk_r: m_kv_sk_r {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_tap>,
+                <&kp KP_N9 &kp KP_N3>,
+                <&macro_release>,
+                <&kp LEFT_ALT>;
+
+            label = "M_KV_SK_R";
+        };
     };
 
     combos {
@@ -533,11 +589,6 @@
             key-positions = <29 28>;
         };
 
-        Language_Swich_ {
-            bindings = <&kp LA(LEFT_SHIFT)>;
-            key-positions = <19 17>;
-        };
-
         L_Backspace_ {
             bindings = <&kp BACKSPACE>;
             key-positions = <13 12>;
@@ -563,16 +614,6 @@
             key-positions = <11 10>;
         };
 
-        Plus_ {
-            bindings = <&kp PLUS>;
-            key-positions = <7 9>;
-        };
-
-        Asterisk_ {
-            bindings = <&kp ASTERISK>;
-            key-positions = <27 29>;
-        };
-
         Equal_ {
             bindings = <&kp EQUAL>;
             key-positions = <31 33>;
@@ -594,13 +635,8 @@
         };
 
         Apostrophe_ {
-            bindings = <&kp SQT>;
+            bindings = <&m_apostrophe>;
             key-positions = <6 7>;
-        };
-
-        Grave_ {
-            bindings = <&kp GRAVE>;
-            key-positions = <6 8>;
         };
 
         Semicolon_ {
@@ -629,12 +665,12 @@
         };
 
         Left_Bracket_ {
-            bindings = <&kp LEFT_BRACKET>;
+            bindings = <&m_kv_sk_l>;
             key-positions = <6 28>;
         };
 
         Right_Bracket_ {
-            bindings = <&kp RIGHT_BRACKET>;
+            bindings = <&m_kv_sk_r>;
             key-positions = <6 29>;
         };
 
@@ -711,6 +747,76 @@
         Ee_ {
             bindings = <&kp SQT>;
             key-positions = <19 29>;
+        };
+
+        Ctrl-C_ {
+            bindings = <&kp LC(C)>;
+            key-positions = <31 8>;
+        };
+
+        Ctrl+V_ {
+            bindings = <&kp LC(V)>;
+            key-positions = <31 9>;
+        };
+
+        iks_xa {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <8 19>;
+        };
+
+        ieee_ {
+            bindings = <&kp SQT>;
+            key-positions = <19 28>;
+        };
+
+        Tv_zn_2 {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <29 18>;
+        };
+
+        pi_ {
+            bindings = <&kp P>;
+            key-positions = <7 9>;
+        };
+
+        Gee_2 {
+            bindings = <&kp SEMICOLON>;
+            key-positions = <19 17>;
+        };
+
+        Lang_swich {
+            bindings = <&kp LA(LEFT_SHIFT)>;
+            key-positions = <27 29>;
+        };
+
+        Plus_ {
+            bindings = <&kp PLUS>;
+            key-positions = <31 18>;
+        };
+
+        Asterisk {
+            bindings = <&kp ASTERISK>;
+            key-positions = <31 19>;
+        };
+
+        grave__ {
+            bindings = <&m_grave>;
+            key-positions = <6 7>;
+        };
+
+        apostrophe__ {
+            bindings = <&m_apostrophe>;
+            key-positions = <6 8>;
+        };
+
+        To_layer_3 {
+            bindings = <&to 3>;
+            key-positions = <33 7>;
+        };
+
+        DPI_cycle {
+            bindings = <&dpi_cycle>;
+            key-positions = <33 17>;
         };
     };
 
