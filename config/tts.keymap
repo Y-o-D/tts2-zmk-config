@@ -142,21 +142,6 @@
 
     macros {
         // ` (Alt + 0096)
-
-        m_grave: m_grave {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <5>;
-            tap-ms = <5>;
-            bindings =
-                <&macro_press>,
-                <&kp LALT>,
-                <&macro_tap>,
-                <&kp KP_N0 &kp KP_N0 &kp KP_N9 &kp KP_N6>,
-                <&macro_release>,
-                <&kp LALT>;
-        };
-
         // ~ (Alt + 0126)
 
         m_tilde: m_tilde {
