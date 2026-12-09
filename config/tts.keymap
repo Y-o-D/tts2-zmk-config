@@ -634,11 +634,6 @@
             key-positions = <27 18>;
         };
 
-        Apostrophe_ {
-            bindings = <&m_apostrophe>;
-            key-positions = <6 7>;
-        };
-
         Semicolon_ {
             bindings = <&m_semi>;
             key-positions = <31 6>;
