@@ -111,7 +111,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <175>;
+            tapping-term-ms = <200>;
             quick-tap-ms = <150>;
             require-prior-idle-ms = <125>;
             flavor = "balanced";
@@ -798,6 +798,11 @@
             bindings = <&dpi_cycle>;
             key-positions = <33 17>;
         };
+
+        yo {
+            bindings = <&kp GRAVE>;
+            key-positions = <11 12>;
+        };
     };
 
     keymap {
@@ -841,7 +846,7 @@
   &kp PAGE_UP     &kp HOME      &kp SCROLLLOCK  &kp PRINTSCREEN  &HM_to LEFT_WIN 0      &trans  &trans  &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2
   &kp PAGE_DOWN   &kp END       &kp C_PAUSE     &kp INSERT       &HM_to LEFT_CONTROL 1  &trans  &trans  &bt BT_SEL 3    &bt BT_SEL 4  &bt BT_CLR
   &studio_unlock  &aim AIM_TOG  &trans          &kp K_MENU       &HM_to LEFT_ALT 2      &trans  &trans  &bt BT_CLR_ALL  &bt BT_PRV    &bt BT_NXT
-  &trans          &trans        &trans          &trans
+  &trans          &trans        &trans          &kp KP_NUMLOCK
             >;
 
             sensor-bindings = <&rot_enc &rot_enc>;
