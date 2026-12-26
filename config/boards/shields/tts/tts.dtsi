@@ -17,7 +17,7 @@
     s_encoder_right: s_encoder_right {
         compatible = "alps,ec11";
         status = "disabled";
-        steps = <48>;
+        steps = <96>;
     };
 
     sensors: sensors {
